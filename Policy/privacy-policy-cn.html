@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlopsMonitor 隐私政策</title>
+<style>
+  :root { --blue:#1F4E79; --dark:#1F2329; --muted:#666; --line:#e3e6ea; --bg:#f6f7f9; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--dark);
+         font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+         line-height:1.7; font-size:16px; }
+  .wrap { max-width:780px; margin:0 auto; background:#fff; padding:32px 28px 56px; min-height:100vh; }
+  h1 { font-size:26px; color:var(--blue); text-align:center; margin:0 0 6px; }
+  .meta { text-align:center; color:var(--muted); font-size:14px; margin-bottom:8px; }
+  .meta div { margin:2px 0; }
+  h2 { font-size:19px; color:var(--blue); margin:28px 0 8px; padding-bottom:6px; border-bottom:1px solid var(--line); }
+  h3 { font-size:16px; margin:18px 0 6px; }
+  p { margin:8px 0; }
+  ul, ol { margin:8px 0; padding-left:22px; }
+  li { margin:4px 0; }
+  table { width:100%; border-collapse:collapse; margin:12px 0; font-size:14px; }
+  th, td { border:1px solid #c8ccd2; padding:8px 10px; text-align:left; vertical-align:top; }
+  th { background:var(--blue); color:#fff; }
+  a { color:#1769c1; word-break:break-word; }
+  .note { background:#fff8e6; border:1px solid #f0d98a; border-radius:6px; padding:10px 14px; font-size:14px; color:#7a5b00; margin:12px 0; }
+  code { background:#eef1f4; padding:1px 5px; border-radius:4px; font-size:13px; }
+  @media (max-width:560px){ .wrap{ padding:20px 16px 40px; } h1{font-size:22px;} table{font-size:13px;} }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>FlopsMonitor 隐私政策</h1>
+<div class="meta">
+  <div><strong>生效日期：</strong>2026-06-18</div>
+  <div><strong>适用应用：</strong>FlopsMonitor（包名 arpgate.FlopsMonitor）</div>
+  <div><strong>开发者：</strong>刘超</div>
+  <div><strong>联系方式：</strong> hkarpgate@gmail.com</div>
+</div>
+
+ 
+<h2>引言</h2>
+<p>感谢您使用 FlopsMonitor（以下简称「本应用」）。本应用是一款设备算力与硬件性能监控工具，可在您的设备本地检测并展示 CPU、GPU、NPU 的浮点运算能力（FLOPS）以及内存、存储、系统等硬件信息。</p>
+<p>本隐私政策依据现行法律法规、Google Play 开发者分发政策（含《用户数据》政策）及适用的法律法规制定，旨在清晰说明本应用如何收集、使用、存储、共享及保护相关信息。</p>
+<p>请您在使用本应用前仔细阅读本政策。一旦您下载、安装或使用本应用，即视为您已阅读并同意本政策；如您不同意，请停止使用并卸载本应用。</p>
+
+<h2>一、我们收集的信息</h2>
+<p>本应用严格遵循「最小必要」原则。除下述内容外，本应用不主动收集您的任何个人身份信息（如姓名、手机号、身份证号、银行卡、通讯录、相册、照片、视频、文件、位置、支付等信息）。</p>
+
+<h3>1. 为实现核心功能而读取的设备信息（仅本地、不上传）</h3>
+<p>为在界面展示设备算力与硬件状态，本应用会在您的设备本地读取以下信息，且仅用于本地展示：</p>
+<ul>
+  <li>设备型号、厂商、Android 系统版本、SoC 型号；</li>
+  <li>内存总量与已用量、存储总量与已用量；</li>
+  <li>CPU 架构、型号、核心数、最高主频；</li>
+  <li>GPU 型号与 OpenGL ES 版本；</li>
+  <li>NPU 型号与算力；</li>
+  <li>据上述参数估算的 CPU/GPU/NPU 浮点运算能力（FP32/FP16/INT8）。</li>
+</ul>
+<p>上述信息仅在应用内存中临时缓存用于界面展示，不会写入文件，也不会上传至开发者或任何服务器。硬件检测过程中的调试信息仅通过 Android 系统 Logcat 本地输出，不回传。</p>
+
+<h3>2. 应用明确不收集的信息</h3>
+<p>本应用不收集、不上传：身份信息、社交与通讯信息、相册/照片/视频/文件、位置信息、支付信息；亦不收集应用崩溃日志或使用统计/埋点数据。本应用未集成 Firebase、Crashlytics 或任何崩溃收集、统计分析 SDK，也无自建服务器。</p>
+
+<h3>3. 语言偏好</h3>
+<p>您在应用内选择的语言设置，仅保存在设备本地（SharedPreferences），不会上传。</p>
+
+<h2>二、第三方服务与广告</h2>
+
+<h3>1. Google AdMob（Google Mobile Ads SDK）</h3>
+<p>本应用通过 Google AdMob 展示广告，包括：</p>
+<ul>
+  <li><strong>横幅广告：</strong>在主界面底部展示；</li>
+  <li><strong>开屏广告：</strong>在应用冷启动或从后台回到前台时展示。</li>
+</ul>
+<p>AdMob 是 Google 提供的广告服务，其依据 Google 隐私政策与相关条款处理广告投放所需信息，可能包括设备的广告标识符（Advertising ID）、设备型号、操作系统版本、IP 地址、大致地理位置及应用使用情况等，用于广告投放、频次控制、反作弊及效果衡量。该等信息由 Google 直接收集与管理，受 <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google 隐私政策</a> 与 <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener">AdMob 相关条款</a> 约束。</p>
+<p>您可以采取以下方式管理广告：</p>
+<ul>
+  <li>在 Android 系统设置中重置或删除广告标识符（设置 → Google → 广告）；</li>
+  <li>在 Google 账户中管理广告个性化设置（<a href="https://ads.google.com/home/settings/" target="_blank" rel="noopener">广告设置</a>）；</li>
+  <li>关闭本应用的网络权限以停止广告加载（不影响本地监控核心功能）。</li>
+</ul>
+<p>开屏广告已遵循 Google《应用开屏广告》政策：仅在应用进入前台时展示，不在应用内页面切换时展示，不连续重复展示，加载或展示失败时静默放行，绝不阻塞您正常使用应用。</p>
+
+<h3>2. 其他组件</h3>
+<p>本应用使用 AndroidX、Google Material Components、ConstraintLayout、AndroidX Lifecycle 等界面与生命周期基础库，这些库不采集您的个人数据。本应用未集成穿山甲、优量汇等第三方广告 SDK，未集成支付、统计、崩溃分析类 SDK。</p>
+
+<h2>三、信息使用方式</h2>
+<p>我们仅在以下范围内使用相关信息：</p>
+<ol>
+  <li>在本地展示设备算力与硬件信息，提供工具核心功能；</li>
+  <li>经 Google AdMob 加载并展示广告；</li>
+  <li>遵守法律法规与 Google Play 平台规则。</li>
+</ol>
+<p>我们不会将相关信息用于向您推送骚扰营销、建立用户画像或与第三方共享进行商业变现（广告服务本身由 Google 依据其政策运营）。</p>
+
+<h2>四、信息共享与披露</h2>
+<ul>
+  <li>本应用不会出售、出租或交易您的任何数据。</li>
+  <li>除通过 Google AdMob 进行广告请求（受 Google 政策约束）外，本应用不会在未经您授权的情况下向第三方披露设备或使用数据。</li>
+  <li>在法律法规、司法机关或行政主管部门依法要求等法定情形下，本应用可能配合提供必要数据。</li>
+</ul>
+
+<h2>五、数据存储、保留与安全</h2>
+<ul>
+  <li><strong>存储位置：</strong>监控数据仅缓存在设备内存中用于展示，不写入文件、不上传；语言偏好保存在设备本地。</li>
+  <li><strong>保留时长：</strong>监控数据在退出展示后即从内存释放，不长期保留；本地设置项随清除应用数据或卸载一并删除。</li>
+  <li><strong>数据备份：</strong>本应用已设置 <code>android:allowBackup=false</code>，不参与系统数据备份。</li>
+  <li><strong>安全措施：</strong>本地数据依托 Android 应用沙箱隔离；正式发布版本已开启代码混淆与资源压缩。本应用不持有需额外加密保护的云端数据。</li>
+</ul>
+
+<h2>六、数据删除与您的权利</h2>
+<ul>
+  <li><strong>删除本地数据：</strong>在系统「设置 → 应用 → FlopsMonitor」中清除存储/缓存，或直接卸载应用，即可清除本应用产生的全部本地数据（含语言偏好）。</li>
+  <li><strong>管理广告标识符：</strong>可在系统设置中重置或删除广告标识符，或在 Google 账户中管理广告个性化。</li>
+  <li><strong>关闭权限：</strong>可随时在系统设置中关闭网络等权限，应用不强制索要。</li>
+  <li><strong>联系与反馈：</strong>如对本政策或数据处理有疑问，可通过本页顶部的联系方式联系我们。</li>
+</ul>
+<p>由于本应用不在自有服务器存储可识别您的数据，故不涉及云端定向删除；广告相关数据由 Google 依据其政策管理。</p>
+
+<h2>七、应用权限说明</h2>
+<p>本应用申请的系统权限及其用途如下。核心监控功能不依赖网络，以下权限均服务于广告展示：</p>
+<table>
+  <thead><tr><th>申请的系统权限</th><th>用途说明</th></tr></thead>
+  <tbody>
+    <tr><td>android.permission.INTERNET</td><td>供 Google AdMob 加载横幅广告与开屏广告</td></tr>
+    <tr><td>android.permission.ACCESS_NETWORK_STATE</td><td>广告 SDK 检测设备网络连接状态</td></tr>
+    <tr><td>com.google.android.gms.permission.AD_ID（含 ACCESS_ADSERVICES_AD_ID / ATTRIBUTION / TOPICS）</td><td>获取广告标识符用于广告投放与归因；Android 13+ 用户可在系统中重置或关闭</td></tr>
+    <tr><td>android.permission.WAKE_LOCK、android.permission.FOREGROUND_SERVICE</td><td>由 play-services-ads SDK 引入，应用自身未使用前台服务</td></tr>
+  </tbody>
+</table>
+
+<h2>八、未成年人保护</h2>
+<p>本应用面向全年龄段普通用户，未专门针对未成年人（特别是 13 岁以下儿童）设计特殊功能，亦不会主动收集未成年人的个人信息。鉴于本应用展示广告，如您是监护人且不希望未成年人接触个性化广告，可引导其在系统设置中关闭广告个性化或删除广告标识符。若您发现未成年人在不知情情况下提供了信息，请联系我们，我们将及时删除。</p>
+
+<h2>九、隐私政策的更新</h2>
+<p>我们可能根据法律法规、Google Play 政策或应用功能的调整，不定期修订本隐私政策。更新后将在应用或上架页面公示；如发生重大变更，将以适当方式提示您。</p>
+
+<h2>十、联系我们</h2>
+<p>如对本隐私政策或个人信息保护有任何疑问、建议或投诉，可通过以下方式联系我们：</p>
+<ul>
+  <li>开发者：刘超</li>
+  <li>邮箱： hkarpgate@gmail.com</li>
+  <li>应用包名：arpgate.FlopsMonitor</li>
+</ul>
+
+</div>
+</body>
+</html>
